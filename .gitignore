@@ -1,0 +1,141 @@
+# ============================================================================
+# Dependencies
+# ============================================================================
+node_modules/
+.pnp/
+.pnp.js
+.pnp.cjs
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# ============================================================================
+# Next.js
+# ============================================================================
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# ============================================================================
+# Production / Deploy
+# ============================================================================
+.vercel/
+.netlify/
+.turbo/
+
+# ============================================================================
+# Environment & Secrets — NEVER commit these
+# ============================================================================
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+.env.*.local
+
+# Supabase local
+supabase/.branches
+supabase/.temp
+supabase/.env
+supabase/seed.local.sql
+
+# Encryption keys, certificates, credentials
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Provider API keys must never be committed
+*.provider-key
+provider-keys.*
+api-keys.*
+
+# ============================================================================
+# Logs
+# ============================================================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ============================================================================
+# Testing
+# ============================================================================
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+playwright/.cache/
+
+# ============================================================================
+# Cache
+# ============================================================================
+.cache/
+.eslintcache
+.stylelintcache
+.parcel-cache
+.swc/
+
+# ============================================================================
+# IDE / Editor
+# ============================================================================
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.history/
+
+# ============================================================================
+# OS
+# ============================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ============================================================================
+# Claude Code / Agent local state
+# ============================================================================
+.claude/projects/
+.claude/cache/
+.claude/sessions/
+
+# ============================================================================
+# Local development scratch
+# ============================================================================
+scratch/
+tmp/
+temp/
+*.local
+
+# ============================================================================
+# Generated artifacts (local dev)
+# ============================================================================
+public/uploads/
+storage/
+artifacts-local/
